@@ -1,1 +1,3 @@
-# taller-de-bestias
+# Taller de Bestias
+
+Videos y miniaturas del canal.
